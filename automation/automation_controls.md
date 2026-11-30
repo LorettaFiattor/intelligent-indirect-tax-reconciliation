@@ -26,7 +26,9 @@ The following are expected results for the completed synthetic demonstration, no
 
 | Metric | Expected result |
 |---|---:|
-| Synthetic transaction lines | 1,000 |
+| ERP transaction lines | 1,000 |
+| Tax Engine transaction lines | 992 |
+| Combined synthetic transaction lines | 1,992 |
 | Unique invoices reconciled | 600 |
 | Matched invoices | 420 |
 | Tax variance exceptions | 120 |
