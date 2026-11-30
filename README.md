@@ -141,6 +141,6 @@ AI-assisted development was used to support formula development, scripting, trou
 
 ## Author
 
-**Loretta Fiattor** — Tax Technology & Finance Transformation | Data Analytics & Automation | Notre Dame MBA ’26
+**Loretta Fiattor** — Tax Technology & Transformation | Finance Transformation | Data Analytics & Automation | Notre Dame MBA ’26
 
 [LinkedIn](https://www.linkedin.com/in/loretta-fiattor/) · [GitHub](https://github.com/LorettaFiattor)
